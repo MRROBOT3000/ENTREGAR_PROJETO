@@ -24,7 +24,7 @@ Menu de execução
 3 - Descriptografar arquivos
 4 - Gerar mensagem fictícia de resgate
 0 - Sair
-4. Como ficará a massa do
+4. Como ficará a pasta do
 laboratório laboratório/
 │
 ├── chave.key
@@ -36,13 +36,13 @@ MENSAGEM_RESGATE_SIMULADA.txt
 ├── documento_teste.recuperado.txt
 ├── anotacoes_teste.txt
 └── relatorio_teste.txt
-A criptografia utiliza a biblioteca Fernet, que oferece criptografia autenticada. A chave é gerada automaticamente e armazenada na pasta do laboratório.
-Código Pronto:
+#A criptografia utiliza a biblioteca Fernet, que oferece criptografia autenticada. A chave é gerada automaticamente e armazenada na pasta do laboratório.
 
+Código Pronto:
 importação do pathlib Caminho
 do cryptography.fernet importação Fernet, InvalidToken
 
-Todas as operações ficam limitadas a esta massa do projeto.
+#Todas as operações ficam limitadas a esta pasta do projeto.
 BASE_DIR = Path(file).resolve().parent
 LAB_DIR = BASE_DIR / "laboratorio"
 TEST_DIR = LAB_DIR / "arquivos_teste"
@@ -187,9 +187,7 @@ while True:
 if name == "main":
 menu()
 
-ransomware_simulado.py
-Baixar script Python⁠
-6. Resultado esperado para o trabalho
+# Resultado esperado para o trabalho
 Ao executar o projeto, você conseguirá demonstrar:
 
 Criação de arquivos fictícios.
