@@ -399,27 +399,35 @@ Ransomware | Atualizações de segurança
 Ambos | Firewall e sandboxing
 
 Plano de resposta a incidentes
+
 Se houver suspeita de infecção:
 
 Isolar o equipamento
+
 Desconectar o computador da internet e da rede local, quando houver suspeita de infecção ativa.
 
 Identificar a ameaça
+
 Investigar processos, arquivos e alertas do antivírus.
 
 Proteger as informações
+
 Preservar evidências e impedir novos acessos indevidos.
 
 Remover a ameaça
+
 Utilizar ferramentas confiáveis de segurança ou suporte especializado.
 
 Recuperar os arquivos
+
 Restaurar os dados utilizando backups confiáveis e verificados.
 
 Trocar credenciais
+
 Alterar senhas potencialmente comprometidas usando um dispositivo confiável.
 
 Comparação das ameaças
+
 Característica | Keylogger | Ransomware
 Objetivo | Capturar informações digitadas | Bloquear acesso aos arquivos
 Principal risco | Roubo de informações | Perda de acesso aos dados
@@ -427,6 +435,7 @@ Impacto | Privacidade e credenciais | Disponibilidade dos dados
 Defesa principal | Proteção de endpoints e credenciais | Backups e proteção de endpoints
 
 Conclusão
+
 A realização deste projeto permite compreender como Keyloggers e Ransomwares podem comprometer a segurança de computadores e informações pessoais.
 O Keylogger demonstra os riscos relacionados à captura indevida de informações digitadas, enquanto o Ransomware demonstra como a criptografia maliciosa pode impedir o acesso aos arquivos.
 Para evitar esses ataques, é fundamental utilizar antivírus atualizado, firewall, ambientes isolados para testes, backups seguros e boas práticas de navegação.
