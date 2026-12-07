@@ -439,13 +439,15 @@ Se houver suspeita de infecção:
       Alterar senhas potencialmente comprometidas usando um dispositivo confiável.
 
 5. Comparação das ameaças
+
 Característica | Keylogger | Ransomware
 Objetivo | Capturar informações digitadas | Bloquear acesso aos arquivos
 Principal risco | Roubo de informações | Perda de acesso aos dados
 Impacto | Privacidade e credenciais | Disponibilidade dos dados
 Defesa principal | Proteção de endpoints e credenciais | Backups e proteção de endpoints
 
-6. Conclusão
+6.Conclusão
+   
 A realização deste projeto permite compreender como Keyloggers e Ransomwares podem comprometer a segurança de computadores e informações pessoais.
 O Keylogger demonstra os riscos relacionados à captura indevida de informações digitadas, enquanto o Ransomware demonstra como a criptografia maliciosa pode impedir o acesso aos arquivos.
 Para evitar esses ataques, é fundamental utilizar antivírus atualizado, firewall, ambientes isolados para testes, backups seguros e boas práticas de navegação.
